@@ -10,4 +10,5 @@ www.youtube.com##.ytThumbnailOverlayBadgeViewModelLarge.ytThumbnailOverlayBadgeV
 www.youtube.com##.ytBadgeShapeText
 www.youtube.com##.ytd-video-renderer.style-scope.metadata-snippet-container-one-line
 www.youtube.com###badges
+www.youtube.com##.ytLockupMetadataViewModelAvatar
 
