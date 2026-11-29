@@ -4,7 +4,6 @@
 www.youtube.com###channel-info
 www.youtube.com###metadata
 www.youtube.com##.ytd-video-renderer.style-scope.metadata-snippet-container
-www.youtube.com###header
 www.youtube.com##div.ytContentMetadataViewModelMetadataRow
 www.youtube.com##.ytThumbnailOverlayBadgeViewModelLarge.ytThumbnailOverlayBadgeViewModelTopStart.ytThumbnailOverlayBadgeViewModelHost
 www.youtube.com##.ytBadgeShapeText
