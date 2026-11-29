@@ -1,12 +1,1 @@
 
-
-www.youtube.com###channel-info
-www.youtube.com###metadata
-www.youtube.com##.ytd-video-renderer.style-scope.metadata-snippet-container
-www.youtube.com##div.ytContentMetadataViewModelMetadataRow
-www.youtube.com##.ytThumbnailOverlayBadgeViewModelLarge.ytThumbnailOverlayBadgeViewModelTopStart.ytThumbnailOverlayBadgeViewModelHost
-www.youtube.com##.ytBadgeShapeText
-www.youtube.com##.ytd-video-renderer.style-scope.metadata-snippet-container-one-line
-www.youtube.com###badges
-www.youtube.com##.ytLockupMetadataViewModelAvatar
-
