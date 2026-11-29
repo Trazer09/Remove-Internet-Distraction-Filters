@@ -1,9 +1,6 @@
 ! Title: Remove YouTube Distraction
 ! Description: Hide shorts, ads, comments, infinite scroll, and other distractions from YouTube.
-! Last modified: 2026-04-20
-! Homepage: https://github.com/Trazer09/Remove-YouTube-Distraction
-! License: https://github.com/Trazer09/Remove-YouTube-Distraction/blob/main/LICENSE
-
+! Homepage: https://github.com/Trazer09/Remove-Internet-Distraction-Filters/
 
 ! --------------------------------------------------
 ! Ads (Desktop)
