@@ -313,3 +313,20 @@ www.youtube.com###voice-search-button > .ytd-masthead.style-scope > yt-button-sh
 
 ! search results time and views data
 www.youtube.com###metadata
+
+
+
+
+
+! Views and "New" button on video thumbnails
+www.youtube.com###channel-info
+www.youtube.com##.ytd-video-renderer.style-scope.metadata-snippet-container
+www.youtube.com##div.ytContentMetadataViewModelMetadataRow
+www.youtube.com##.ytThumbnailOverlayBadgeViewModelLarge.ytThumbnailOverlayBadgeViewModelTopStart.ytThumbnailOverlayBadgeViewModelHost
+www.youtube.com##.ytBadgeShapeText
+www.youtube.com##.ytd-video-renderer.style-scope.metadata-snippet-container-one-line
+www.youtube.com###badges
+
+! Channel Avatar
+www.youtube.com##.ytLockupMetadataViewModelAvatar
+
