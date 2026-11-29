@@ -330,3 +330,11 @@ www.youtube.com###badges
 ! Channel Avatar
 www.youtube.com##.ytLockupMetadataViewModelAvatar
 
+
+! Date and time in description and channel tick + Avatar
+www.youtube.com###masthead > .ytd-masthead.style-scope
+www.youtube.com###info-container
+www.youtube.com###structured-description > .ytd-structured-description-content-renderer.style-scope
+www.youtube.com##.ytd-video-owner-renderer.style-scope.yt-simple-endpoint
+www.youtube.com##.ytBadgeShapeTypography.ytBadgeShapeModern.ytBadgeShapeNoText.ytBadgeShapeDefault.ytBadgeShapeHost
+
