@@ -1,4 +1,5 @@
-! List + Unhook extension
+
+! Sponsorblock + Dearrow 
 
 www.youtube.com###channel-info
 www.youtube.com###metadata
