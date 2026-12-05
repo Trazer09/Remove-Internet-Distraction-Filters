@@ -336,5 +336,5 @@ www.youtube.com##.ytBadgeShapeTypography.ytBadgeShapeModern.ytBadgeShapeNoText.y
 
 
 ! Search 
- www.youtube.com###masthead > .ytd-masthead.style-scope
+! www.youtube.com###masthead > .ytd-masthead.style-scope
 
