@@ -338,3 +338,7 @@ www.youtube.com##.ytBadgeShapeTypography.ytBadgeShapeModern.ytBadgeShapeNoText.y
 ! Search 
 ! www.youtube.com###masthead > .ytd-masthead.style-scope
 
+! Latest from shelf in search result
+ www.youtube.com##ytd-shelf-renderer.ytd-item-section-renderer.style-scope > .ytd-shelf-renderer.style-scope
+
+
